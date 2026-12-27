@@ -167,8 +167,7 @@ figcaption{display:flex;justify-content:space-between;margin-top:14px;font-weigh
 .fussnote{margin-top:18px;font-size:.9375rem;color:#48616a}
 
 /* Kontakt */
-.kontakt{position:relative;isolation:isolate;margin-top:-80px;padding-top:calc(clamp(80px,10vw,150px) + 80px)}
-.kontakt::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(var(--nacht),rgb(4 13 20/.8) 30%,rgb(4 13 20/.8) 65%,var(--nacht)),url(video/himmel-klein.webp) 50% 0/cover}
+.kontakt{position:relative;background:#000;margin-top:-80px;padding-top:calc(clamp(80px,10vw,150px) + 80px)}
 .kontakt__in,.person{max-width:1440px;margin:auto;padding-left:var(--rand);padding-right:var(--rand)}
 .kontakt__in{display:grid;gap:56px}
 .kontakt .lead{margin-top:22px}
@@ -197,6 +196,8 @@ form .knopf{justify-self:start}.meldung{font-weight:500;color:var(--gold)}.meldu
 @media(min-width:900px){.kontakt__in{grid-template-columns:1fr 1fr;gap:clamp(56px,8vw,130px)}}
 .fuss{max-width:1440px;margin:auto;padding:28px var(--rand) 36px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;color:var(--grau);font-size:1rem}
 .fuss a{display:inline-block;padding:10px 0;margin-right:24px}
+/* Startseite: Fuß schwarz über die ganze Breite, wie der Kontaktbereich */
+.fuss--schwarz{background:#000;box-shadow:0 0 0 100vmax #000;clip-path:inset(0 -100vmax)}
 /* Unterseiten */
 .recht{max-width:800px;margin:auto;padding:150px var(--rand) 80px;min-height:80svh}
 .recht h1{font-size:clamp(2.25rem,6vw,4rem);margin-bottom:28px;hyphens:auto}.recht h2{font-size:1.5rem;letter-spacing:-.015em;line-height:1.2;margin:36px 0 8px}.recht p{color:#dbe6ea}.recht p+p{margin-top:12px}
