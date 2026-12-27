@@ -1,0 +1,8 @@
+# intern
+docs/
+_versionen/
+.claude/
+*.pdf
+__pycache__/
+Thumbs.db
+.DS_Store
